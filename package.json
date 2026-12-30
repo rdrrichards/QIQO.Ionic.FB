@@ -15,7 +15,7 @@
   "dependencies": {
     "@angular/common": "22.1.6",
     "@angular/core": "20.3.25",
-    "@angular/fire": "20.0.1",
+    "@angular/fire": "22.0.0",
     "@angular/forms": "22.1.6",
     "@angular/platform-browser": "22.1.6",
     "@angular/platform-browser-dynamic": "20.0.7",
@@ -24,7 +24,7 @@
     "@ionic-native/splash-screen": "^5.36.0",
     "@ionic-native/status-bar": "^5.36.0",
     "@ionic/angular": "^5.8.5",
-    "firebase": "^11.0.2",
+    "firebase": "^13.5.1",
     "g": "^2.0.1",
     "rxjs": "^6.5.5",
     "tslib": "^1.11.1",
